@@ -1,0 +1,85 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <value>
+          <list size="72">
+            <item index="0" class="java.lang.String" itemvalue="ib_insync" />
+            <item index="1" class="java.lang.String" itemvalue="tqsdk" />
+            <item index="2" class="java.lang.String" itemvalue="numpy" />
+            <item index="3" class="java.lang.String" itemvalue="requests" />
+            <item index="4" class="java.lang.String" itemvalue="redis" />
+            <item index="5" class="java.lang.String" itemvalue="pymysql" />
+            <item index="6" class="java.lang.String" itemvalue="flask-login" />
+            <item index="7" class="java.lang.String" itemvalue="pyarmor" />
+            <item index="8" class="java.lang.String" itemvalue="tenacity" />
+            <item index="9" class="java.lang.String" itemvalue="apscheduler" />
+            <item index="10" class="java.lang.String" itemvalue="pyecharts" />
+            <item index="11" class="java.lang.String" itemvalue="gevent" />
+            <item index="12" class="java.lang.String" itemvalue="mytt" />
+            <item index="13" class="java.lang.String" itemvalue="ipywidgets" />
+            <item index="14" class="java.lang.String" itemvalue="dbutils" />
+            <item index="15" class="java.lang.String" itemvalue="baostock" />
+            <item index="16" class="java.lang.String" itemvalue="tornado" />
+            <item index="17" class="java.lang.String" itemvalue="pyfolio-reloaded" />
+            <item index="18" class="java.lang.String" itemvalue="polygon-api-client" />
+            <item index="19" class="java.lang.String" itemvalue="qiniu" />
+            <item index="20" class="java.lang.String" itemvalue="akshare" />
+            <item index="21" class="java.lang.String" itemvalue="sqlalchemy" />
+            <item index="22" class="java.lang.String" itemvalue="pandas" />
+            <item index="23" class="java.lang.String" itemvalue="prettytable" />
+            <item index="24" class="java.lang.String" itemvalue="chardet" />
+            <item index="25" class="java.lang.String" itemvalue="tqdm" />
+            <item index="26" class="java.lang.String" itemvalue="alpaca-py" />
+            <item index="27" class="java.lang.String" itemvalue="lark-oapi" />
+            <item index="28" class="java.lang.String" itemvalue="ccxt" />
+            <item index="29" class="java.lang.String" itemvalue="django" />
+            <item index="30" class="java.lang.String" itemvalue="pinyin" />
+            <item index="31" class="java.lang.String" itemvalue="futu-api" />
+            <item index="32" class="java.lang.String" itemvalue="snapshot_selenium" />
+            <item index="33" class="java.lang.String" itemvalue="matplotlib" />
+            <item index="34" class="java.lang.String" itemvalue="flask" />
+            <item index="35" class="java.lang.String" itemvalue="tushare" />
+            <item index="36" class="java.lang.String" itemvalue="networkx" />
+            <item index="37" class="java.lang.String" itemvalue="scikit-learn" />
+            <item index="38" class="java.lang.String" itemvalue="seaborn" />
+            <item index="39" class="java.lang.String" itemvalue="Deprecated" />
+            <item index="40" class="java.lang.String" itemvalue="pytest-cov" />
+            <item index="41" class="java.lang.String" itemvalue="Cython" />
+            <item index="42" class="java.lang.String" itemvalue="optuna" />
+            <item index="43" class="java.lang.String" itemvalue="pyarrow" />
+            <item index="44" class="java.lang.String" itemvalue="scipy" />
+            <item index="45" class="java.lang.String" itemvalue="python-docx" />
+            <item index="46" class="java.lang.String" itemvalue="pytest" />
+            <item index="47" class="java.lang.String" itemvalue="streamlit" />
+            <item index="48" class="java.lang.String" itemvalue="rs_czsc" />
+            <item index="49" class="java.lang.String" itemvalue="cryptography" />
+            <item index="50" class="java.lang.String" itemvalue="dill" />
+            <item index="51" class="java.lang.String" itemvalue="plotly" />
+            <item index="52" class="java.lang.String" itemvalue="parse" />
+            <item index="53" class="java.lang.String" itemvalue="loguru" />
+            <item index="54" class="java.lang.String" itemvalue="click" />
+            <item index="55" class="java.lang.String" itemvalue="requests_toolbelt" />
+            <item index="56" class="java.lang.String" itemvalue="oss2" />
+            <item index="57" class="java.lang.String" itemvalue="statsmodels" />
+            <item index="58" class="java.lang.String" itemvalue="pytz" />
+            <item index="59" class="java.lang.String" itemvalue="lightgbm" />
+            <item index="60" class="java.lang.String" itemvalue="clickhouse_connect" />
+            <item index="61" class="java.lang.String" itemvalue="openpyxl" />
+            <item index="62" class="java.lang.String" itemvalue="tzlocal" />
+            <item index="63" class="java.lang.String" itemvalue="pymongo" />
+            <item index="64" class="java.lang.String" itemvalue="pyqtgraph" />
+            <item index="65" class="java.lang.String" itemvalue="PySide6" />
+            <item index="66" class="java.lang.String" itemvalue="peewee" />
+            <item index="67" class="java.lang.String" itemvalue="QDarkStyle" />
+            <item index="68" class="java.lang.String" itemvalue="importlib-metadata" />
+            <item index="69" class="java.lang.String" itemvalue="deap" />
+            <item index="70" class="java.lang.String" itemvalue="simplejson" />
+            <item index="71" class="java.lang.String" itemvalue="Flask" />
+          </list>
+        </value>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>

@@ -1,0 +1,2 @@
+rag/** filter=lfs diff=lfs merge=lfs -text
+nasdaq_stocks_data_top20/** filter=lfs diff=lfs merge=lfs -text
