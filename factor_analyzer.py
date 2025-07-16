@@ -228,7 +228,7 @@ def get_stock_data(
         symbol: str,
         sdt: str = "20150101",
         edt: str = "20220101",
-        data_dir: str = "C:/Users/Administrator/PycharmProjects/factor_mining/nasdaq_stocks_data_top20",
+        data_dir: str = "/Users/honglin/PycharmProjects/factor_mining/nasdaq_stocks_data_top20",
 ) -> pd.DataFrame:
     """
     获取股票数据
@@ -411,7 +411,7 @@ class FactorAnalyzer:
         dfk = dfk.set_index(["symbol", "dt"]).sort_index()
         module_init=path.split('/')[-1]
         try:
-            py_file = [f for f in os.listdir(path) if f.startswith('factor_0')]
+            py_file = [f for f in os.listdir(path) if f.startswith('factor_0002')]
 
             for f in py_file[:]:
                 module_path = f"{module_init}.{f[:-3]}"
@@ -1034,13 +1034,13 @@ class FactorAnalyzer:
 
 
 if __name__ == "__main__":
-    d='C:/Users/Administrator/PycharmProjects/factor_mining/Deepseekv3'
+    d='/Users/honglin/PycharmProjects/factor_mining/alpha_101'
 
     f_a=FactorAnalyzer()
-    df = f_a.calculate_factor_by_path(d,sdt='2022-01-01',edt='2025-06-01',test_dt='2024-01-01')
+    df = f_a.calculate_factor_by_path(d,sdt='2015-01-01',edt='2022-01-01',test_dt='2024-01-01')
     df = df.replace(True, 1)
     df = df.replace(False, -1)
-    py_file = [f for f in os.listdir(d) if f.startswith('factor_0')]
+    py_file = [f for f in os.listdir(d) if f.startswith('factor_0002')]
     ic_mean = []
     ic_dict={}
     for f in py_file[:]:
